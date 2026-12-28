@@ -1,0 +1,26 @@
+# Rust
+target/
+**/*.rs.bk
+Cargo.lock.bak
+
+# Secrets – niemals committen
+.env
+*.pem
+*.key
+
+# sqlx Offline-Daten (werden bei Bedarf regenerated)
+# .sqlx/
+
+# Node / Frontend
+node_modules/
+dashboard/dist/
+dist/
+
+# IDE
+.idea/
+.vscode/
+
+# Backups lokal
+/backups/
+# Laufzeitdaten (SQLite-DB, Backups) – niemals committen
+/data/

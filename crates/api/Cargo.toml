@@ -1,0 +1,32 @@
+[package]
+name = "api"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+shared = { workspace = true }
+db = { workspace = true }
+domain = { workspace = true }
+axum = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+sqlx = { workspace = true }
+tracing = { workspace = true }
+uuid = { workspace = true }
+reqwest = { workspace = true }
+chrono = { workspace = true }
+sha2 = { workspace = true }
+rand = { workspace = true }
+secrecy = { workspace = true }
+urlencoding = "2"
+serde_urlencoded = "0.7"
+tower-http = { version = "0.6", features = ["fs", "set-header"] }
+tokio.workspace = true
+
+[dev-dependencies]
+tokio = { workspace = true }
+tower = "0.5"
