@@ -112,9 +112,7 @@ export default function ServersView() {
                   {s.enabled ? 'Aktiv' : 'Inaktiv'}
                 </span>
                 {s.maintenance_mode && (
-                  <span className="badge danger" style={{ marginLeft: 6 }}>
-                    Wartung
-                  </span>
+                  <span className="badge danger badge-gap">Wartung</span>
                 )}
               </td>
               <td>{s.language.toUpperCase()}</td>
@@ -130,7 +128,6 @@ export default function ServersView() {
                   </button>
                   <button
                     className={s.maintenance_mode ? 'primary' : 'secondary'}
-                    style={{ marginLeft: 6 }}
                     disabled={busyId === s.guild_id}
                     onClick={() => toggleMaintenance(s)}
                   >
